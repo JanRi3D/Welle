@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Steering wheel -->
+    <string name="wheel_title">Lenkrad</string>
+    <string name="wheel_how">Tipp auf eine Zeile und drück dann die Taste am Lenkrad</string>
+    <string-array name="wheel_jobs">
+        <item>Nächster Favorit</item>
+        <item>Voriger Favorit</item>
+        <item>Pause und Play</item>
+        <item>30 Sekunden zurück</item>
+        <item>Titel merken</item>
+        <item>Welle öffnen</item>
+    </string-array>
+    <string name="wheel_no_button">Keine Taste</string>
+    <string name="wheel_swap">Vor und zurück tauschen</string>
+    <string name="wheel_where">Die Tasten für vor, zurück und Pause gehen überall. Andere Tasten gehen nur, solange Welle zu sehen ist.</string>
+    <string name="wheel_press">Drück jetzt die Taste am Lenkrad.</string>
+    <string name="wheel_nothing">Nichts passiert? Dann behält das Autoradio diese Taste für sich, und keine App kann sie verwenden.</string>
+    <string name="wheel_use">Diese Taste nehmen</string>
+    <string name="wheel_taken">Bisher war sie für „%1$s“ da. Dafür gibt es dann keine Taste mehr.</string>
+
+    <!-- Station logos -->
+    <string name="logos_title">Senderlogos</string>
+    <string name="logos_get">Logos holen</string>
+    <string name="logos_download">Herunterladen</string>
+    <string name="logos_stop">Stopp</string>
+    <plurals name="logos_progress">
+        <item quantity="one">%1$d von %2$d Sendern, %3$d Logo</item>
+        <item quantity="other">%1$d von %2$d Sendern, %3$d Logos</item>
+    </plurals>
+    <string name="logos_there">Sender mit Logo: %1$d von %2$d</string>
+    <string name="logos_source">Von den Sendern, über das Internet.</string>
+    <string name="logos_broken_off">Die Internetverbindung ist weg. Versuch es später noch einmal.</string>
+    <string name="logos_no_answer">Keine Antwort aus dem Internet</string>
+    <string name="logos_no_answer_note">Versuch es noch einmal, wenn du online bist.</string>
+    <string name="logos_open">Logo-Paket öffnen</string>
+    <string name="logos_open_note">Gespeicherte Logos aus einer Datei</string>
+    <string name="logos_save">Als Logo-Paket speichern</string>
+    <string name="logos_save_note">Im Ordner Dokumente</string>
+    <string name="logos_saving">Wird gespeichert…</string>
+
+    <string name="logos_change">Tipp auf einen Sender, um sein Logo zu ändern</string>
+    <string name="logos_no_stations">Noch keine Sender</string>
+    <string name="logos_no_stations_note">Nach einem Suchlauf findest du hier deine Sender.</string>
+    <string-array name="logos_notes">
+        <item>Kein Logo</item>
+        <item>Wartet</item>
+        <item>Logo gesetzt</item>
+        <item>Kein Logo gefunden</item>
+    </string-array>
+
+    <string name="logos_of">Logo von %1$s</string>
+    <string name="logos_choose">Datei wählen</string>
+    <string name="logos_remove">Logo entfernen</string>
+    <string name="logos_no_picture">Welle kann in „%1$s“ kein Bild lesen.</string>
+
+    <string name="logos_opening">Das Logo-Paket wird geöffnet…</string>
+    <string name="logos_no_pack">„%1$s“ ist kein Logo-Paket.</string>
+    <string name="logos_none_fits">Keins dieser Logos passt zu einem Sender hier.</string>
+    <plurals name="logos_opened">
+        <item quantity="one">%1$d Sender hat sein Logo bekommen.</item>
+        <item quantity="other">%1$d Sender haben ihr Logo bekommen.</item>
+    </plurals>
+    <string name="logos_saved">Im Ordner Dokumente gespeichert: %1$s</string>
+    <string name="logos_none_to_save">Es gibt noch keine Logos zum Speichern.</string>
+
+    <!-- Backup -->
+    <string name="backup_title">Sicherung</string>
+    <string name="backup_save">Speichern</string>
+    <string name="backup_what">Sender, Favoriten, Titel, Logos, Designs und Einstellungen in einer Datei. Sie bleibt da, wenn du Welle neu installierst.</string>
+    <string name="backup_to">Speichern auf</string>
+    <string name="backup_save_now">Sicherung speichern</string>
+    <string name="backup_saving">Wird gespeichert…</string>
+    <string name="backup_last">Letzte Sicherung: %1$s</string>
+    <string name="backup_never">Noch keine Sicherung</string>
+    <string name="backup_no_stick">Es ist kein USB-Stick da. Steck erst einen ein.</string>
+    <string name="backup_saved">Gespeichert auf: %1$s</string>
+
+    <string name="backup_restore">Wiederherstellen</string>
+    <string name="backup_restoring">Wird wiederhergestellt…</string>
+    <plurals name="backup_stations">
+        <item quantity="one">%1$d Sender</item>
+        <item quantity="other">%1$d Sender</item>
+    </plurals>
+    <plurals name="backup_presets">
+        <item quantity="one">%1$d Favorit</item>
+        <item quantity="other">%1$d Favoriten</item>
+    </plurals>
+    <string name="backup_other">Andere Datei wählen</string>
+    <string name="backup_other_note">Aus einem Ordner oder von einem USB-Stick</string>
+    <string name="backup_looking">Sicherungen werden gesucht…</string>
+    <string name="backup_none">Keine Sicherung gefunden, auch nicht auf einem USB-Stick.</string>
+    <string name="backup_reading">Die Datei wird gelesen…</string>
+    <string name="backup_no_backup">„%1$s“ ist keine Sicherung, die diese Version von Welle lesen kann.</string>
+    <string name="backup_ask">Sicherung „%1$s“ wiederherstellen?</string>
+    <string name="backup_ask_text">Deine Sender, Favoriten, Titel, Logos, Designs und Einstellungen werden durch die aus der Sicherung ersetzt.</string>
+    <string name="backup_restored">Wiederhergestellt: %1$s</string>
+    <string name="backup_not_restored">Das hat nicht geklappt. Es ist alles wie vorher.</string>
+    <string-array name="backup_dates">
+        <item>\'Heute\', HH:mm</item>
+        <item>\'Gestern\', HH:mm</item>
+        <item>d. MMMM</item>
+        <item>d. MMMM yyyy</item>
+    </string-array>
+</resources>

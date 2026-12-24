@@ -1,0 +1,50 @@
+{
+  "name": "Night Flight",
+  "day": "Ion",
+  "night": "Ion",
+  "sets": [
+    {
+      "name": "Ion",
+      "sky": "#0B1A33",
+      "ground": "#04070E",
+      "text": "#EAF6FF",
+      "muted": "#8DAAC2",
+      "button": "#0A1526",
+      "edge": "#22405E",
+      "main": "#3FD8FF",
+      "onMain": "#00141D"
+    },
+    {
+      "name": "Aurora",
+      "sky": "#08261F",
+      "ground": "#030A08",
+      "text": "#EBFFF7",
+      "muted": "#8DB5A6",
+      "button": "#081A15",
+      "edge": "#1F4A3D",
+      "main": "#4DF0B0",
+      "onMain": "#00180F"
+    },
+    {
+      "name": "Plasma",
+      "sky": "#231038",
+      "ground": "#09050F",
+      "text": "#F8EFFF",
+      "muted": "#B39CC6",
+      "button": "#170C24",
+      "edge": "#44285E",
+      "main": "#E58AFF",
+      "onMain": "#1D0029"
+    },
+    {
+      "name": "Dawn",
+      "sky": "#D6E6F2",
+      "ground": "#F4F8FB",
+      "text": "#0A1C2B",
+      "muted": "#44596B",
+      "button": "#E7F0F6",
+      "edge": "#A9C1D3",
+      "main": "#00617E"
+    }
+  ]
+}

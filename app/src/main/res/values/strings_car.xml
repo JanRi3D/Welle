@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Steering wheel -->
+    <string name="wheel_title">Steering wheel</string>
+    <string name="wheel_how">Tap a line, then press the button on the steering wheel</string>
+    <!-- In the order of the enum Job. -->
+    <string-array name="wheel_jobs">
+        <item>Next preset</item>
+        <item>Previous preset</item>
+        <item>Pause and play</item>
+        <item>30 seconds back</item>
+        <item>Keep the song</item>
+        <item>Open Welle</item>
+    </string-array>
+    <string name="wheel_no_button">No button</string>
+    <string name="wheel_swap">Swap next and previous</string>
+    <string name="wheel_where">The next, previous and pause buttons work everywhere. Other buttons only work while Welle is on the screen.</string>
+    <string name="wheel_press">Press the button on the steering wheel now.</string>
+    <string name="wheel_nothing">Nothing happens? Then the car radio keeps that button for itself, and no app can use it.</string>
+    <string name="wheel_use">Use this button</string>
+    <string name="wheel_taken">Until now it was for “%1$s”, which then has no button.</string>
+
+    <!-- Station logos -->
+    <string name="logos_title">Station logos</string>
+    <string name="logos_get">Get logos</string>
+    <string name="logos_download">Download</string>
+    <string name="logos_stop">Stop</string>
+    <!-- Stations that were looked at, all stations, and logos. -->
+    <plurals name="logos_progress">
+        <item quantity="one">%1$d of %2$d stations, %3$d logo</item>
+        <item quantity="other">%1$d of %2$d stations, %3$d logos</item>
+    </plurals>
+    <string name="logos_there">Stations with a logo: %1$d of %2$d</string>
+    <string name="logos_source">From the broadcasters, over the internet.</string>
+    <string name="logos_broken_off">The internet connection was lost. Try again later.</string>
+    <string name="logos_no_answer">No answer from the internet</string>
+    <string name="logos_no_answer_note">Try again when there is a connection.</string>
+    <string name="logos_open">Open a logo pack</string>
+    <string name="logos_open_note">A saved set from a file</string>
+    <string name="logos_save">Save as a logo pack</string>
+    <string name="logos_save_note">In the Documents folder</string>
+    <string name="logos_saving">Saving…</string>
+
+    <string name="logos_change">Tap a station to change its logo</string>
+    <string name="logos_no_stations">No stations yet</string>
+    <string name="logos_no_stations_note">After a scan you find your stations here.</string>
+    <!-- In the order of the enum LogoNote. -->
+    <string-array name="logos_notes">
+        <item>No logo</item>
+        <item>Waiting</item>
+        <item>Logo set</item>
+        <item>No logo found</item>
+    </string-array>
+
+    <string name="logos_of">Logo of %1$s</string>
+    <string name="logos_choose">Choose a file</string>
+    <string name="logos_remove">Remove logo</string>
+    <string name="logos_no_picture">Welle cannot read a picture from “%1$s”.</string>
+
+    <string name="logos_opening">Opening the logo pack…</string>
+    <string name="logos_no_pack">“%1$s” is no logo pack.</string>
+    <string name="logos_none_fits">None of these logos fits a station here.</string>
+    <plurals name="logos_opened">
+        <item quantity="one">%1$d station got its logo.</item>
+        <item quantity="other">%1$d stations got their logo.</item>
+    </plurals>
+    <string name="logos_saved">Saved in the Documents folder: %1$s</string>
+    <string name="logos_none_to_save">There are no logos to save yet.</string>
+
+    <!-- Backup -->
+    <string name="backup_title">Backup</string>
+    <string name="backup_save">Save</string>
+    <string name="backup_what">Stations, presets, songs, logos, themes and settings in one file. It stays there when you install Welle again.</string>
+    <string name="backup_to">Save to</string>
+    <string name="backup_save_now">Save a backup</string>
+    <string name="backup_saving">Saving…</string>
+    <string name="backup_last">Last backup: %1$s</string>
+    <string name="backup_never">No backup yet</string>
+    <string name="backup_no_stick">There is no USB stick. Plug one in first.</string>
+    <!-- "This device" or "USB stick". -->
+    <string name="backup_saved">Saved to: %1$s</string>
+
+    <string name="backup_restore">Restore</string>
+    <string name="backup_restoring">Restoring…</string>
+    <plurals name="backup_stations">
+        <item quantity="one">%1$d station</item>
+        <item quantity="other">%1$d stations</item>
+    </plurals>
+    <plurals name="backup_presets">
+        <item quantity="one">%1$d preset</item>
+        <item quantity="other">%1$d presets</item>
+    </plurals>
+    <string name="backup_other">Choose another file</string>
+    <string name="backup_other_note">From a folder or a USB stick</string>
+    <string name="backup_looking">Looking for backups…</string>
+    <string name="backup_none">No backup found on this device or a USB stick.</string>
+    <string name="backup_reading">Reading the file…</string>
+    <string name="backup_no_backup">“%1$s” is no backup that this version of Welle can read.</string>
+    <!-- A day, see backup_dates. -->
+    <string name="backup_ask">Restore the backup “%1$s”?</string>
+    <string name="backup_ask_text">Your stations, presets, songs, logos, themes and settings are replaced by the ones in the backup.</string>
+    <string name="backup_restored">Restored: %1$s</string>
+    <string name="backup_not_restored">That did not work. Everything is as it was.</string>
+    <!-- Patterns for a date: today, yesterday, in this year, in another year. Words stand between \' and \'. -->
+    <string-array name="backup_dates">
+        <item>\'Today\', HH:mm</item>
+        <item>\'Yesterday\', HH:mm</item>
+        <item>d MMMM</item>
+        <item>d MMMM yyyy</item>
+    </string-array>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_cancel">Abbrechen</string>
+    <string name="app_close">Schließen</string>
+    <string name="app_done">Fertig</string>
+    <string name="app_remove">Entfernen</string>
+    <string name="app_this_device">Dieses Gerät</string>
+    <string name="app_usb_stick">USB-Stick</string>
+    <string name="app_no_files">Welle darf keine Dateien verwenden. In den Einstellungen des Geräts kannst du es erlauben.</string>
+    <string name="app_choose_again">Android hat Welle in der Zwischenzeit beendet. Bitte wähle die Datei noch einmal.</string>
+    <string name="app_not_saved">Das hat nicht geklappt. Ist noch Platz für die Datei?</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Used on many screens. -->
+    <string name="app_cancel">Cancel</string>
+    <string name="app_close">Close</string>
+    <string name="app_done">Done</string>
+    <string name="app_remove">Remove</string>
+    <string name="app_this_device">This device</string>
+    <string name="app_usb_stick">USB stick</string>
+    <string name="app_no_files">Welle may not use files. You can allow it in the settings of the device.</string>
+    <string name="app_choose_again">Android closed Welle in the meantime. Please choose the file again.</string>
+    <string name="app_not_saved">That did not work. Is there room for the file?</string>
+</resources>

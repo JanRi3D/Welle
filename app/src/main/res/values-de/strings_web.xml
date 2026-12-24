@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="web_title">Webradio</string>
+    <string-array name="web_tabs">
+        <item>Suchen</item>
+        <item>Playlist</item>
+        <item>Von Hand</item>
+        <item>Meine Sender</item>
+        <item>Mobile Daten</item>
+    </string-array>
+    <string name="web_wrong_address">Das ist keine Webadresse.</string>
+
+    <!-- Find -->
+    <string name="web_name">Sendername</string>
+    <string name="web_any_name">Beliebiger Name</string>
+    <string name="web_country">Land</string>
+    <string name="web_all_countries">Alle Länder</string>
+    <string name="web_genre">Genre</string>
+    <string name="web_all_genres">Alle Genres</string>
+    <string name="web_search">Suchen</string>
+    <string name="web_searching">Suche läuft…</string>
+    <string name="web_popular">Beliebte Sender: %1$s</string>
+    <string name="web_popular_all">Beliebte Sender</string>
+    <string name="web_nothing">Keine Sender zu dieser Suche gefunden.</string>
+    <string name="web_start">Such nach Name, Land oder Genre.</string>
+    <string name="web_no_service">Der Suchdienst antwortet nicht. Prüf die Verbindung und such noch einmal.</string>
+    <string name="web_service">Suchdienst: %1$s</string>
+    <string name="web_change">Ändern</string>
+    <string name="web_add">Hinzufügen</string>
+    <string name="web_added">Hinzugefügt</string>
+    <string name="web_add_station">%1$s hinzufügen</string>
+    <string name="web_added_station">Hinzugefügt: %1$s</string>
+
+    <string-array name="web_countries">
+        <item>Deutschland</item>
+        <item>Österreich</item>
+        <item>Schweiz</item>
+        <item>Großbritannien</item>
+        <item>Irland</item>
+        <item>Frankreich</item>
+        <item>Niederlande</item>
+        <item>Belgien</item>
+        <item>Luxemburg</item>
+        <item>Italien</item>
+        <item>Spanien</item>
+        <item>Portugal</item>
+        <item>Polen</item>
+        <item>Tschechien</item>
+        <item>Dänemark</item>
+        <item>Schweden</item>
+        <item>Norwegen</item>
+        <item>Finnland</item>
+        <item>USA</item>
+        <item>Kanada</item>
+    </string-array>
+    <string-array name="web_genres">
+        <item>Pop</item>
+        <item>Rock</item>
+        <item>Nachrichten</item>
+        <item>Klassik</item>
+        <item>Jazz</item>
+        <item>Elektronisch</item>
+        <item>Oldies</item>
+        <item>Hits</item>
+        <item>Dance</item>
+        <item>Talk</item>
+        <item>Schlager</item>
+        <item>Alternative</item>
+        <item>Metal</item>
+        <item>Hip-Hop</item>
+        <item>Country</item>
+        <item>Kinder</item>
+        <item>Kultur</item>
+    </string-array>
+
+    <!-- Playlist -->
+    <string name="web_from_file">Aus einer Datei</string>
+    <string name="web_choose_file">Datei wählen</string>
+    <string name="web_from_address">Von einer Adresse</string>
+    <string name="web_load">Laden</string>
+    <string name="web_endings">Welle liest Playlists, die auf .m3u, .m3u8 oder\u00a0.pls enden.</string>
+    <string name="web_playlist_first">Wähl eine Playlist aus. Ihre Sender erscheinen dann hier.</string>
+    <string name="web_loading">Wird geladen…</string>
+    <string name="web_bad_file">Welle findet keine Sender in dieser Datei.</string>
+    <string name="web_bad_address">Welle findet keine Sender unter dieser Adresse. Prüf sie und die Verbindung.</string>
+    <plurals name="web_playlist">
+        <item quantity="one">%2$s, %1$d Sender</item>
+        <item quantity="other">%2$s, %1$d Sender</item>
+    </plurals>
+    <string name="web_add_all">Alle hinzufügen</string>
+
+    <!-- By hand -->
+    <string name="web_own_name">Name</string>
+    <string name="web_stream">Adresse des Streams</string>
+    <string name="web_add_and_play">Hinzufügen und hören</string>
+    <string name="web_then_listed">Der Sender steht dann in der Senderliste unter Webradio.</string>
+
+    <!-- My stations -->
+    <string name="web_test">Test</string>
+    <string name="web_testing">Test läuft…</string>
+    <string name="web_stream_ok">Stream OK</string>
+    <string name="web_no_answer">Keine Antwort</string>
+    <string name="web_test_station">%1$s testen</string>
+    <string name="web_remove_station">%1$s entfernen</string>
+    <string name="web_remove_preset">Den Sender trotzdem entfernen? Der Platz wird dann wieder frei.</string>
+    <string name="web_none_yet">Noch keine Webradios. Füg eins über die Suche hinzu.</string>
+
+    <!-- Search service -->
+    <string name="web_service_title">Suchdienst</string>
+    <string name="web_service_address">Adresse des Suchdienstes</string>
+    <string name="web_save">Speichern</string>
+    <string name="web_service_note">Jeder Server des Projekts Radio Browser funktioniert. Lass den ersten stehen, wenn du unsicher bist.</string>
+
+    <!-- Mobile data -->
+    <string name="web_sound">Klang über das Internet</string>
+    <string name="web_low">Niedrig</string>
+    <string name="web_low_note">Etwa 30 MB pro Stunde</string>
+    <string name="web_medium">Mittel</string>
+    <string name="web_medium_note">Etwa 60 MB pro Stunde</string>
+    <string name="web_best">Hoch</string>
+    <string name="web_best_note">Bis zu 145 MB pro Stunde</string>
+    <string name="web_sound_note">Ein Sender ohne kleineren Stream spielt den, den er hat. DAB+ braucht keine mobilen Daten.</string>
+    <string name="web_used_in">Verbraucht im %1$s</string>
+    <string name="web_used_since">Verbraucht seit %1$d. %2$s</string>
+    <string name="web_from">Ab %1$d. %2$s</string>
+    <string name="web_used_web">Webradio</string>
+    <string name="web_used_dab">DAB+-Sender</string>
+    <string name="web_used_dab_note">Ohne DAB-Empfang</string>
+    <string name="web_limit">Limit</string>
+    <string name="web_tell_me">Melden ab</string>
+    <string name="web_off">Aus</string>
+    <string name="web_and_then">Und dann</string>
+    <string name="web_go_on">Weiter</string>
+    <string name="web_stop">Stopp</string>
+    <string name="web_from_day">Zählt ab Tag</string>
+    <string name="web_from_day_note">Wenn dein Datenvolumen neu beginnt</string>
+    <string name="web_earlier">Früherer Tag</string>
+    <string name="web_later">Späterer Tag</string>
+</resources>

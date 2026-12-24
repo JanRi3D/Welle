@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="web_title">Web radio</string>
+    <!-- In the order of the enum WebTab. -->
+    <string-array name="web_tabs">
+        <item>Find</item>
+        <item>Playlist</item>
+        <item>By hand</item>
+        <item>My stations</item>
+        <item>Mobile data</item>
+    </string-array>
+    <string name="web_wrong_address">This is not a web address.</string>
+
+    <!-- Find -->
+    <string name="web_name">Station name</string>
+    <string name="web_any_name">Any name</string>
+    <string name="web_country">Country</string>
+    <string name="web_all_countries">All countries</string>
+    <string name="web_genre">Genre</string>
+    <string name="web_all_genres">All genres</string>
+    <string name="web_search">Search</string>
+    <string name="web_searching">Searching…</string>
+    <string name="web_popular">Popular stations: %1$s</string>
+    <string name="web_popular_all">Popular stations</string>
+    <string name="web_nothing">No stations found for this search.</string>
+    <string name="web_start">Search by name, country or genre.</string>
+    <string name="web_no_service">The search service does not answer. Check the connection and search again.</string>
+    <string name="web_service">Search service: %1$s</string>
+    <string name="web_change">Change</string>
+    <string name="web_add">Add</string>
+    <string name="web_added">Added</string>
+    <string name="web_add_station">Add %1$s</string>
+    <string name="web_added_station">Added: %1$s</string>
+
+    <!-- In the order of WebChoices.COUNTRIES. -->
+    <string-array name="web_countries">
+        <item>Germany</item>
+        <item>Austria</item>
+        <item>Switzerland</item>
+        <item>United Kingdom</item>
+        <item>Ireland</item>
+        <item>France</item>
+        <item>Netherlands</item>
+        <item>Belgium</item>
+        <item>Luxembourg</item>
+        <item>Italy</item>
+        <item>Spain</item>
+        <item>Portugal</item>
+        <item>Poland</item>
+        <item>Czechia</item>
+        <item>Denmark</item>
+        <item>Sweden</item>
+        <item>Norway</item>
+        <item>Finland</item>
+        <item>USA</item>
+        <item>Canada</item>
+    </string-array>
+    <!-- In the order of WebChoices.GENRES. -->
+    <string-array name="web_genres">
+        <item>Pop</item>
+        <item>Rock</item>
+        <item>News</item>
+        <item>Classical</item>
+        <item>Jazz</item>
+        <item>Electronic</item>
+        <item>Oldies</item>
+        <item>Hits</item>
+        <item>Dance</item>
+        <item>Talk</item>
+        <item>Schlager</item>
+        <item>Alternative</item>
+        <item>Metal</item>
+        <item>Hip-hop</item>
+        <item>Country</item>
+        <item>Kids</item>
+        <item>Culture</item>
+    </string-array>
+
+    <!-- Playlist -->
+    <string name="web_from_file">From a file</string>
+    <string name="web_choose_file">Choose a file</string>
+    <string name="web_from_address">From an address</string>
+    <string name="web_load">Load</string>
+    <string name="web_endings">Welle reads playlists that end in .m3u, .m3u8 or\u00a0.pls.</string>
+    <string name="web_playlist_first">Choose a playlist. Its stations then appear here.</string>
+    <string name="web_loading">Loading…</string>
+    <string name="web_bad_file">Welle finds no stations in this file.</string>
+    <string name="web_bad_address">Welle finds no stations at this address. Check it, and the connection.</string>
+    <plurals name="web_playlist">
+        <item quantity="one">%2$s, %1$d station</item>
+        <item quantity="other">%2$s, %1$d stations</item>
+    </plurals>
+    <string name="web_add_all">Add all</string>
+
+    <!-- By hand -->
+    <string name="web_own_name">Name</string>
+    <string name="web_stream">Address of the stream</string>
+    <string name="web_add_and_play">Add and play</string>
+    <string name="web_then_listed">It then appears in the station list under Web radio.</string>
+
+    <!-- My stations -->
+    <string name="web_test">Test</string>
+    <string name="web_testing">Testing…</string>
+    <string name="web_stream_ok">Stream OK</string>
+    <string name="web_no_answer">No answer</string>
+    <string name="web_test_station">Test %1$s</string>
+    <string name="web_remove_station">Remove %1$s</string>
+    <string name="web_remove_preset">Remove the station anyway? The preset is free again then.</string>
+    <string name="web_none_yet">No web stations yet. Add one from a search.</string>
+
+    <!-- Search service -->
+    <string name="web_service_title">Search service</string>
+    <string name="web_service_address">Address of the search service</string>
+    <string name="web_save">Save</string>
+    <string name="web_service_note">Any server of the Radio Browser project works. Leave the first one if you are not sure.</string>
+
+    <!-- Mobile data -->
+    <string name="web_sound">Sound over the internet</string>
+    <string name="web_low">Low</string>
+    <string name="web_low_note">About 30 MB an hour</string>
+    <string name="web_medium">Medium</string>
+    <string name="web_medium_note">About 60 MB an hour</string>
+    <string name="web_best">Best</string>
+    <string name="web_best_note">Up to 145 MB an hour</string>
+    <string name="web_sound_note">A station without a smaller stream plays the one it has. DAB+ needs no mobile data.</string>
+    <!-- The name of a month. The others: a month that does not begin on the first day, "15" and "December". -->
+    <string name="web_used_in">Used in %1$s</string>
+    <string name="web_used_since">Used since %1$d %2$s</string>
+    <string name="web_from">From %1$d %2$s</string>
+    <string name="web_used_web">Web radio</string>
+    <string name="web_used_dab">DAB+ stations</string>
+    <string name="web_used_dab_note">While there was no DAB signal</string>
+    <string name="web_limit">Limit</string>
+    <string name="web_tell_me">Tell me at</string>
+    <string name="web_off">Off</string>
+    <string name="web_and_then">And then</string>
+    <string name="web_go_on">Go on</string>
+    <string name="web_stop">Stop</string>
+    <string name="web_from_day">Counts from day</string>
+    <string name="web_from_day_note">When your data plan starts again</string>
+    <string name="web_earlier">Earlier day</string>
+    <string name="web_later">Later day</string>
+</resources>

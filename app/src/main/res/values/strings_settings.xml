@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The list of pages, in the order of the enum Page. -->
+    <string-array name="settings_pages">
+        <item>General</item>
+        <item>Radio screen</item>
+        <item>Steering wheel</item>
+        <item>Picture</item>
+        <item>Sound</item>
+        <item>Look</item>
+        <item>Station logos</item>
+        <item>Web radio</item>
+        <item>Backup</item>
+        <item>About</item>
+    </string-array>
+
+    <!-- General -->
+    <string name="general_title">General</string>
+    <string name="general_start">Start</string>
+    <string name="general_language">Language</string>
+    <string name="general_language_auto">Auto</string>
+    <string name="general_with_car">Start with the car</string>
+    <string name="general_with_car_note">Silent only if you paused it</string>
+    <string name="general_at_start">When it starts</string>
+    <string name="general_show">Show Welle</string>
+    <string name="general_only_play">Only play</string>
+    <!-- Only from Android 10 on, and only while it is not allowed. -->
+    <string name="general_allow">Allow Welle to show itself</string>
+    <string name="general_allow_note">Android calls it: display over other apps</string>
+    <string name="general_cannot_allow">This device has no page to allow that.</string>
+    <string name="general_leave">Leave</string>
+    <string name="general_home">Home button</string>
+    <string name="general_home_note">When you tap Home in Welle</string>
+    <string name="general_plays_on">Plays on</string>
+    <string name="general_stops">Stops</string>
+    <string name="general_back">Back closes Welle</string>
+    <string name="general_back_note">Off: back keeps it playing</string>
+    <string name="general_others">Close for other sound</string>
+    <string name="general_others_note">It still plays at the next start</string>
+    <string name="general_reception">Reception</string>
+    <string name="general_follow">Follow the station</string>
+    <string name="general_follow_note">Changes frequency when the signal drops</string>
+    <string name="general_online">Continue over the internet</string>
+    <string name="general_online_note">When DAB is gone. Uses mobile data</string>
+    <string name="general_steady">Prevent stuttering</string>
+    <string name="general_steady_note">For weak signals, still a test</string>
+    <string name="general_adapter">Look for the adapter at start</string>
+    <string name="general_adapter_note">Off: for web radio only</string>
+</resources>

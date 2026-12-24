@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scan_title">Suchlauf</string>
+
+    <string name="scan_ready">Bereit zum Suchlauf</string>
+    <string name="scan_ready_text">Welle sucht alles, was hier zu empfangen ist. Der Ton macht so lange Pause.</string>
+    <string name="scan_start">Suchlauf starten</string>
+
+    <string name="scan_percent">%1$d %%</string>
+    <string name="scan_running_text">Der Ton macht Pause, solange der Tuner sucht.</string>
+    <string name="scan_stop">Anhalten</string>
+
+    <string name="scan_paused">Pause bei %1$d %%</string>
+    <string name="scan_paused_text">Deine Senderliste bleibt, wie sie war, bis ein Suchlauf ganz durchläuft.</string>
+    <string name="scan_continue">Fortsetzen</string>
+    <string name="scan_discard">Verwerfen</string>
+
+    <string name="scan_found_one">1 Sender gefunden</string>
+    <string name="scan_found">%1$d Sender gefunden</string>
+    <string name="scan_added_none">Suchlauf fertig. Nichts Neues, alle Sender sind geblieben.</string>
+    <string name="scan_added_one">Suchlauf fertig. Ein Sender ist neu, alle anderen sind geblieben.</string>
+    <string name="scan_added">Suchlauf fertig. %1$s Sender sind neu, alle anderen sind geblieben.</string>
+    <string name="scan_renewed">Suchlauf fertig. Favoriten bleiben, auch wenn sie nicht gefunden wurden.</string>
+    <string name="scan_started_over">Suchlauf fertig. Senderliste und Favoriten sind neu.</string>
+    <string name="scan_listen">Radio hören</string>
+    <string name="scan_again">Neu suchen</string>
+
+    <string-array name="scan_numbers">
+        <item>Zwei</item>
+        <item>Drei</item>
+        <item>Vier</item>
+        <item>Fünf</item>
+        <item>Sechs</item>
+        <item>Sieben</item>
+        <item>Acht</item>
+        <item>Neun</item>
+        <item>Zehn</item>
+        <item>Elf</item>
+        <item>Zwölf</item>
+    </string-array>
+
+    <string name="scan_nothing">Keine Sender gefunden</string>
+    <string name="scan_nothing_text">Schau, ob die Antenne angeschlossen ist und am Fenster oder draußen sitzt. Fahr weg von Gebäuden und Parkhäusern und such dann neu.</string>
+
+    <string name="scan_list">Deine Liste nach dem Suchlauf</string>
+    <string-array name="scan_modes">
+        <item>Ergänzen</item>
+        <item>Erneuern</item>
+        <item>Von vorn</item>
+    </string-array>
+    <string-array name="scan_mode_notes">
+        <item>Nichts geht verloren</item>
+        <item>Favoriten bleiben</item>
+        <item>Löscht auch Favoriten</item>
+    </string-array>
+    <string name="scan_so_far">Bisher gefunden</string>
+    <string name="scan_all_found">Gefunden</string>
+    <string name="scan_nothing_yet">Noch nichts.</string>
+    <string name="scan_nothing_found">Auf keinem Kanal etwas gefunden.</string>
+
+    <!-- The questions after the first scan -->
+    <string name="start_title">Mit dem Auto starten?</string>
+    <string name="start_text">Das Radio spielt dann deinen letzten Sender, sobald das Auto Strom hat. Nur wenn du pausiert hast, bleibt es still.</string>
+    <string name="start_yes">Ja, mit dem Auto starten</string>
+    <string name="start_no">Jetzt nicht</string>
+    <string name="start_when">Beim Start</string>
+    <string name="start_show">Welle zeigen</string>
+    <string name="start_show_note">Das Radio ist zu sehen</string>
+    <string name="start_play">Nur spielen</string>
+    <string name="start_play_note">Eine andere App bleibt zu sehen</string>
+    <string name="start_plug">Ein letzter Schritt</string>
+    <string name="start_plug_text">Zieh den USB-Adapter ab und steck ihn wieder ein. Wenn Android fragt, setz den Haken bei „%1$s“. Dann fragt es nie wieder.</string>
+    <string name="start_tick">Setz diesen Haken bei Android</string>
+    <string name="start_tick_default">Standardmäßig verwenden</string>
+    <string name="start_tick_always">Immer Welle öffnen</string>
+</resources>

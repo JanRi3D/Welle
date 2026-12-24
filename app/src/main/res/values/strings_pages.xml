@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Radio screen -->
+    <string name="layout_title">Radio screen</string>
+    <string name="layout_presets">Presets</string>
+    <!-- In the order of the enum PresetLayout. -->
+    <string-array name="layout_shapes">
+        <item>4 below</item>
+        <item>6 below</item>
+        <item>8 below</item>
+        <item>12 on the right</item>
+        <item>No presets</item>
+    </string-array>
+    <string name="layout_pages">Pages</string>
+    <string name="layout_fewer_pages">Lower pages</string>
+    <string name="layout_more_pages">Raise pages</string>
+    <!-- "Stations" is the button on the radio screen. -->
+    <plurals name="layout_hidden">
+        <item quantity="one">%1$d preset only under Stations</item>
+        <item quantity="other">%1$d presets only under Stations</item>
+    </plurals>
+    <string name="layout_texts">Buttons and text</string>
+    <string name="layout_step">Previous and next</string>
+    <string name="layout_step_presets">Presets</string>
+    <string name="layout_step_all">All stations</string>
+    <string name="layout_clock">Clock</string>
+    <string name="layout_details">Technical details</string>
+    <string name="layout_details_note">Ensemble, channel and frequency</string>
+    <string name="layout_station_text">Text from the station</string>
+    <string name="layout_below">Below</string>
+    <string name="layout_above">Above</string>
+    <string name="layout_overlay">Over other apps</string>
+    <string name="layout_overlay_note">While Welle is hidden</string>
+    <string name="layout_off">Off</string>
+    <string name="layout_seconds">%1$d s</string>
+    <string name="layout_always">Always</string>
+    <string name="layout_not_allowed">Welle may not show anything over other apps, so this stays off.</string>
+    <string name="layout_cannot_allow">This device has no page to allow that, so it stays off.</string>
+    <string name="layout_edges">Edges of the screen</string>
+    <string name="layout_notch">Keep the notch clear</string>
+    <string name="layout_no_status">Hide the status bar</string>
+    <string name="layout_full">Full screen</string>
+    <string name="layout_full_note">All bars hidden</string>
+    <string name="layout_all_bars">Show all bars</string>
+
+    <!-- Sound -->
+    <string name="sound_title">Sound</string>
+    <string name="sound_welle">Welle</string>
+    <string name="sound_volume">Volume</string>
+    <string name="sound_lower">Lower volume</string>
+    <string name="sound_raise">Raise volume</string>
+    <string name="sound_percent">%1$d %%</string>
+    <string name="sound_even">Even volume</string>
+    <string name="sound_even_note">The same for every station</string>
+    <string name="sound_noise">Less noise</string>
+    <string name="sound_noise_note">Fades down hiss in quiet passages</string>
+    <string name="sound_others">When another app speaks</string>
+    <string name="sound_mute">Mute</string>
+    <string name="sound_mute_note">Off: the radio only gets quieter</string>
+    <string name="sound_then">Volume then</string>
+    <string name="sound_then_note">During navigation</string>
+    <string name="sound_traffic_and_back">Traffic and going back</string>
+    <string name="sound_traffic">Traffic news</string>
+    <string name="sound_traffic_note">Switches over, then back again</string>
+    <string name="sound_paused">Also while paused</string>
+    <string name="sound_paused_note">Never over another app’s music</string>
+    <string name="sound_back">Go back up to</string>
+    <string name="sound_back_note">Kept in memory</string>
+    <string name="sound_off">Off</string>
+    <string name="sound_minutes">%1$d min</string>
+
+    <!-- About -->
+    <string name="about_title">About</string>
+    <string name="about_app">This app</string>
+    <string name="about_version">Version</string>
+    <string name="about_adapter">USB adapter</string>
+    <string name="about_not_searched">Not searched for yet</string>
+    <string name="about_none">Not found</string>
+    <string name="about_asking">Waiting for permission</string>
+    <string name="about_denied">Permission denied</string>
+    <string name="about_unsupported">Not supported</string>
+    <string name="about_starting">Starting…</string>
+    <string name="about_ready">Ready</string>
+    <string name="about_lost">Unplugged</string>
+    <string name="about_search">Search again</string>
+    <string name="about_searching">Searching…</string>
+    <string name="about_privacy">Privacy</string>
+    <string name="about_privacy_note">What Welle sends, and to whom</string>
+    <string name="about_licences">Open source licences</string>
+    <string name="about_purpose">DAB+ and web radio for the car</string>
+
+    <!-- Privacy -->
+    <string name="privacy_short">In short</string>
+    <string name="privacy_short_text">Welle is a radio. It has no accounts, no advertising, no analytics and no tracking, and it sends nothing to its author.</string>
+    <string name="privacy_device">What stays on the device</string>
+    <string name="privacy_device_text">Settings, station lists, presets, logos, the songs you kept and your own picture are stored inside the app. Uninstalling the app removes them. A backup stays where you saved it. If Android backs up your device, everything but the logos is in that backup, too. Other apps on the device, such as launchers, can see which station and which song is playing.</string>
+    <string name="privacy_web">Web radio</string>
+    <string name="privacy_web_text">Welle connects to the address of the station you play. That server sees your IP address and the name “Welle/2.0”.</string>
+    <string name="privacy_search">Station search</string>
+    <string name="privacy_search_text">Your search text, country and genre go to the search service shown on the web radio page. Station icons come from the addresses it lists. If a server of the Radio Browser project does not answer, Welle asks another one of the project.</string>
+    <string name="privacy_logos">Logos and DAB over the internet</string>
+    <string name="privacy_logos_text">For each DAB station Welle looks up a name under radiodns.org. If the broadcaster takes part, the logo and the internet address of the station come from its server. If your network cannot look up the name, Welle asks Quad9 or Cloudflare.</string>
+    <string name="privacy_location">Location</string>
+    <string name="privacy_location_text">For the theme “With the sun” and for dimming, Welle reads the position the device already knows. It is never sent. Without permission it estimates the sunset from the time zone.</string>
+    <string name="privacy_usb">USB</string>
+    <string name="privacy_usb_text">Welle only talks to the DAB adapter.</string>
+    <string name="privacy_faults">Messages for finding faults</string>
+    <string name="privacy_faults_text">Welle writes technical messages to the log of the device. Nothing is uploaded.</string>
+
+    <!-- Licences -->
+    <string name="licences_irt">IRT DAB library</string>
+    <string name="licences_irt_text">Talks to the USB tuner and decodes DAB+. By the Institut für Rundfunktechnik.\nGNU LGPL 2.1 or later</string>
+    <string name="licences_kotlin">Kotlin</string>
+    <string name="licences_kotlin_text">The language of Welle, with its standard library. By JetBrains.\nApache License 2.0</string>
+    <string name="licences_fec">Reed-Solomon codec</string>
+    <string name="licences_fec_text">Repairs reception errors. From libfec by Phil Karn, KA9Q.\nGNU LGPL 2.1</string>
+    <string name="licences_barlow">Barlow</string>
+    <string name="licences_barlow_text">The typeface. By The Barlow Project Authors.\nSIL Open Font License 1.1</string>
+    <string name="licences_conscrypt">Conscrypt</string>
+    <string name="licences_conscrypt_text">Secure connections on Android 4. By Google.\nApache License 2.0</string>
+    <string name="licences_roots">Root certificates</string>
+    <string name="licences_roots_text">So that old devices can check newer web servers. Mozilla’s list, as in Eclipse Temurin 25.\nMozilla Public License 2.0</string>
+    <string name="licences_boringssl">BoringSSL</string>
+    <string name="licences_boringssl_text">The encryption inside Conscrypt. By Google, from OpenSSL.\nOpenSSL, SSLeay, ISC and MIT licences</string>
+    <string name="licences_in_full">Licences in full</string>
+    <string name="licences_lgpl_note">For the IRT DAB library, copyright © 2018 IRT GmbH, and the Reed-Solomon codec in it, copyright © 2002–2004 Phil Karn, KA9Q. The library was changed for Welle. Its source code, with all changes, is part of the source code of Welle.</string>
+    <string name="licences_ofl_note">For the typeface Barlow</string>
+    <string name="licences_apache_note">For Conscrypt and Kotlin</string>
+    <string name="licences_mpl_note">For the root certificates. Their list is part of the source code of Welle.</string>
+    <string name="licences_boringssl_note">For the encryption inside Conscrypt</string>
+
+    <!-- Choosing a file -->
+    <string name="files_title">Choose a file</string>
+    <string name="files_up">One folder up</string>
+    <string name="files_card">Memory card</string>
+    <string name="files_only">Only %1$s</string>
+    <string name="files_wait">One moment…</string>
+    <string name="files_empty">There is nothing to choose here.</string>
+    <string name="files_no_storage">Welle finds no folders on this device and no USB stick.</string>
+    <string name="files_lost">This folder cannot be read</string>
+</resources>

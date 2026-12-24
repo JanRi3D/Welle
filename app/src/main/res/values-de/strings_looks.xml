@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Picture -->
+    <string name="picture_title">Bild</string>
+    <string name="picture_slideshow">Diashow</string>
+    <string name="picture_station">Bilder vom Sender</string>
+    <string name="picture_station_note">Aus: immer das Logo</string>
+    <string name="picture_see_through">Durchsichtig</string>
+    <string name="picture_off">Aus</string>
+    <string name="picture_percent">%1$d %%</string>
+    <string name="picture_dim">Nachts dunkler</string>
+    <string name="picture_brightness">Helligkeit nachts</string>
+    <string name="picture_behind">Hinter dem Bild</string>
+    <string name="picture_behind_note">Zu sehen, wenn ein Sender kein Bild schickt oder die Diashow durchsichtig ist.</string>
+    <string-array name="picture_backdrops">
+        <item>Nichts</item>
+        <item>Balken</item>
+        <item>Kreis</item>
+        <item>Regenbogen</item>
+        <item>Equalizer</item>
+        <item>Wellen</item>
+        <item>Retro</item>
+        <item>Dein Bild</item>
+    </string-array>
+    <string name="picture_moment">Einen Moment…</string>
+    <string name="picture_no_picture">Das lässt sich nicht als Bild öffnen.</string>
+
+    <!-- Look -->
+    <string name="look_title">Aussehen</string>
+    <string name="look_time">Tageszeit</string>
+    <string-array name="look_times">
+        <item>Mit der Sonne</item>
+        <item>Wie das Gerät</item>
+        <item>Nacht</item>
+        <item>Morgen</item>
+        <item>Tag</item>
+        <item>Abend</item>
+    </string-array>
+    <string name="look_sun">„Mit der Sonne“ wechselt, wenn sie auf- oder untergeht. Dafür zählt der letzte bekannte Standort oder die Zeitzone.</string>
+    <string name="look_main">Haupttaste und Skala</string>
+    <string-array name="look_accents">
+        <item>Bernstein</item>
+        <item>Minze</item>
+        <item>Himmelblau</item>
+    </string-array>
+    <string name="look_own_main">%1$s hat dafür eigene Farben.</string>
+    <string name="look_theme">Ganzes Design ändern</string>
+    <string name="look_theme_note">Eins aus einer Datei öffnen</string>
+
+    <!-- Themes -->
+    <string name="themes_title">Designs</string>
+    <string name="themes_open">Design-Datei öffnen</string>
+    <string name="themes_tap">Zum Verwenden antippen</string>
+    <string name="themes_built_in">Fest eingebaut</string>
+    <string name="themes_from_file">Aus einer Datei</string>
+    <string name="themes_horizon">Horizon hat eigene Farben für Morgen, Tag, Abend und Nacht.</string>
+    <string name="themes_by_day">Am Tag</string>
+    <string name="themes_at_night">In der Nacht</string>
+    <string name="themes_see">Im Radio ansehen</string>
+    <string name="themes_save">Als Datei speichern</string>
+    <string name="themes_save_note">Zum Ändern oder Weitergeben</string>
+    <string name="themes_saved">In Download gespeichert als %1$s</string>
+    <string name="themes_remove">Design entfernen</string>
+    <string name="themes_about">Ein Design ist eine kleine Textdatei mit Namen und Farben. Für ein eigenes: eins speichern, in einem Texteditor ändern und hier öffnen.</string>
+    <string name="themes_way_back">Die Einstellungen behalten immer diese Farben. So findest du jederzeit zurück.</string>
+    <string name="themes_no_theme">Diese Datei ist kein Design für Welle.</string>
+    <string name="themes_use">Design „%1$s“ verwenden?</string>
+    <string name="themes_checked">Geprüft: Der Text ist gut zu lesen. Welle übernimmt die Farben, und alle Tasten bleiben, wo sie sind.</string>
+    <string name="themes_choice">Es hat diese Farben. Du wählst eine für den Tag und eine für die Nacht:</string>
+    <string name="themes_no_choice">Es hat diese Farben, für den Tag und für die Nacht:</string>
+    <string name="themes_use_key">Design verwenden</string>
+    <string name="themes_not_now">Jetzt nicht</string>
+    <string name="themes_hard_to_read">Dieses Design wäre schwer zu lesen</string>
+    <string name="themes_hard_to_read_text">Der Text hebt sich zu wenig vom Hintergrund ab. Welle behält dein jetziges Design.</string>
+    <string name="themes_another">Andere Datei wählen</string>
+    <string name="themes_remove_title">Design „%1$s“ entfernen?</string>
+    <string name="themes_remove_text">Du kannst die Datei später wieder öffnen, wenn du sie noch hast.</string>
+    <string name="themes_keep">Behalten</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown for a moment while the app starts, before the first screen has its own colours. -->
+    <color name="start_background">#0B1B1C</color>
+
+    <!-- The platform's own theme: AndroidX and Material no longer run on Android 4. -->
+    <style name="Theme.Welle" parent="android:Theme.Holo.NoActionBar">
+        <item name="android:windowBackground">@color/start_background</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

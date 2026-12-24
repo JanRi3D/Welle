@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The DAB+ adapter, 16C0:05DC. -->
+<resources>
+    <usb-device
+        product-id="1500"
+        vendor-id="5824" />
+</resources>

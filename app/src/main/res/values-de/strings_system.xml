@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Notification -->
+    <string name="system_channel">Radiosteuerung</string>
+    <string name="system_previous">Zurück</string>
+    <string name="system_next">Weiter</string>
+    <string name="system_play">Play</string>
+    <string name="system_pause">Pause</string>
+
+    <!-- What the radio is doing, for the notification, the lock screen and launchers -->
+    <string name="system_paused">Pause</string>
+    <string name="system_muted">Eine andere App hat den Ton</string>
+    <string name="system_tuning">Sender wird eingestellt…</string>
+    <string name="system_no_signal">Kein Empfang</string>
+    <string name="system_going_online">Kein Empfang. Weiter über das Internet…</string>
+    <string name="system_connecting">Verbinden…</string>
+    <string name="system_buffering">Laden… %1$d %%</string>
+    <string name="system_reconnecting">Neu verbinden…</string>
+    <string name="system_no_answer">Der Sender antwortet nicht</string>
+    <string name="system_unplayable">Das Gerät kann den Ton nicht abspielen</string>
+    <string name="system_data_used">Die mobilen Daten für diesen Monat sind aufgebraucht</string>
+    <string name="system_scanning">Sendersuche… %1$d %%</string>
+    <string name="system_no_stations">Noch keine Sender</string>
+    <string name="system_no_adapter">Kein Adapter gefunden</string>
+    <string name="system_allow">USB-Zugriff erlauben</string>
+    <string name="system_denied">USB-Zugriff verweigert</string>
+    <string name="system_unsupported">Adapter passt nicht</string>
+    <string name="system_starting">Adapter startet…</string>
+    <string name="system_unplugged">Adapter getrennt</string>
+
+    <!-- A message, also over other apps -->
+    <string name="system_limit">Dein Limit für mobile Daten ist für diesen Monat erreicht</string>
+
+    <!-- Traffic news, also over other apps -->
+    <string name="system_traffic">Verkehrsmeldung</string>
+    <string name="system_traffic_from">Von %1$s</string>
+    <string name="system_traffic_line">Verkehrsmeldung von %1$s</string>
+    <string name="system_skip">Überspringen</string>
+
+    <!-- Buttons on the steering wheel -->
+    <string name="system_key_next">Nächster Titel</string>
+    <string name="system_key_previous">Voriger Titel</string>
+    <string name="system_key_play_pause">Play / Pause</string>
+    <string name="system_key_play">Play</string>
+    <string name="system_key_pause">Pause</string>
+    <string name="system_key_stop">Stopp</string>
+    <string name="system_key_forward">Vorspulen</string>
+    <string name="system_key_rewind">Zurückspulen</string>
+    <string name="system_key_headset">Headset-Taste</string>
+    <string name="system_key_volume_up">Lauter</string>
+    <string name="system_key_volume_down">Leiser</string>
+    <string name="system_key_mute">Stumm</string>
+    <string name="system_key_call">Anruf annehmen</string>
+    <string name="system_key_hang_up">Auflegen</string>
+    <string name="system_key_voice">Sprachsteuerung</string>
+    <string name="system_key_menu">Menü</string>
+    <string name="system_key_search">Suche</string>
+    <string name="system_key_channel_up">Kanal hoch</string>
+    <string name="system_key_channel_down">Kanal runter</string>
+    <string name="system_key_other">Taste %1$d</string>
+</resources>

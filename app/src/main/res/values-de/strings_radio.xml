@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="radio_stations">Sender</string>
+    <string name="radio_settings">Einstellungen</string>
+    <string name="radio_home">Home</string>
+    <string name="radio_keep">Merken</string>
+    <string name="radio_kept">Gemerkt</string>
+    <string name="radio_save">Speichern</string>
+    <string name="radio_preset">Platz %1$d</string>
+    <string name="radio_play">Play</string>
+    <string name="radio_pause">Pause</string>
+    <string name="radio_live">Live</string>
+    <string name="radio_skip">Überspringen</string>
+    <string name="radio_back">30 Sekunden zurück</string>
+    <string name="radio_next_preset">Nächster Favorit</string>
+    <string name="radio_previous_preset">Voriger Favorit</string>
+    <string name="radio_next_station">Nächster Sender</string>
+    <string name="radio_previous_station">Voriger Sender</string>
+    <string name="radio_hold">Halten zum Speichern</string>
+    <string name="radio_more">Weitere Favoriten</string>
+    <string name="radio_minutes">%1$d min</string>
+    <string name="radio_behind">%1$s hinter live</string>
+    <string name="radio_picture">Bild vom Sender</string>
+
+    <string name="radio_web">Webradio</string>
+    <string name="radio_online">Über das Internet</string>
+    <string name="radio_no_dab">Hier kein DAB-Empfang</string>
+    <string-array name="radio_signal">
+        <item>Kein Empfang</item>
+        <item>Schwacher Empfang</item>
+        <item>Mäßiger Empfang</item>
+        <item>Guter Empfang</item>
+        <item>Sehr guter Empfang</item>
+    </string-array>
+
+    <string name="radio_muted">Stumm, solange eine andere App den Ton hat</string>
+    <string name="radio_tuning">Sender wird eingestellt…</string>
+    <string name="radio_no_signal">Hier kein Empfang. Sobald es wieder geht, spielt der Sender weiter.</string>
+    <string name="radio_no_signal_no_data">Hier kein Empfang, und die mobilen Daten für diesen Monat sind aufgebraucht.</string>
+    <string name="radio_going_online">Kein DAB-Empfang. Weiter über das Internet…</string>
+    <string name="radio_connecting">Verbinden…</string>
+    <string name="radio_buffering">Laden… %1$d %%</string>
+    <string name="radio_reconnecting">Neu verbinden…</string>
+    <string name="radio_no_answer">Der Sender antwortet nicht</string>
+    <string name="radio_unplayable">Dieses Gerät kann den Ton des Senders nicht abspielen</string>
+    <string name="radio_data_used">Die mobilen Daten für diesen Monat sind aufgebraucht. Mit Play geht es trotzdem weiter.</string>
+    <string name="radio_paused">Pause. Mit Play geht es hier weiter.</string>
+    <string name="radio_stopped">Pause</string>
+    <string name="radio_traffic">Verkehr</string>
+    <string name="radio_traffic_from">Von %1$s. Danach geht es zurück zu %2$s.</string>
+    <string name="radio_traffic_own">Live von %1$s. Danach geht es weiter, wo du warst.</string>
+
+    <string name="radio_is_preset">%1$s liegt auf Platz %2$d</string>
+    <string name="radio_order">Reihenfolge ändern</string>
+    <string name="radio_remove">Entfernen</string>
+    <string name="radio_cancel">Abbrechen</string>
+    <string name="radio_preset_taken">Platz %1$d: %2$s</string>
+    <string name="radio_replace">Stattdessen %1$s hier speichern?</string>
+    <string name="radio_save_here">Hier speichern</string>
+    <string name="radio_clear">Platz leeren</string>
+
+    <!-- Messages instead of a station -->
+    <string name="notice_moment">Einen Moment</string>
+    <string name="notice_no_stations">Noch keine Sender</string>
+    <string name="notice_no_stations_text">Ein Suchlauf findet, was hier zu empfangen ist.</string>
+    <string name="notice_no_stations_key">Sender suchen</string>
+    <string name="notice_no_stations_state">USB-Tuner bereit</string>
+    <string name="notice_no_adapter">Kein Adapter gefunden</string>
+    <string name="notice_no_adapter_text">Schließ einen DAB+-USB-Adapter an oder hör stattdessen über das Internet.</string>
+    <string name="notice_search_again">Erneut suchen</string>
+    <string name="notice_no_tuner_state">Kein USB-Tuner</string>
+    <string name="notice_search_off">Adaptersuche ist aus</string>
+    <string name="notice_search_off_text">Welle sucht beim Start keinen USB-Adapter. Such jetzt danach, um einen zu verwenden.</string>
+    <string name="notice_search_off_key">Jetzt suchen</string>
+    <string name="notice_allow">USB-Zugriff erlauben</string>
+    <string name="notice_allow_text">Bestätige die Frage auf dem Bildschirm, damit Welle den Adapter verwenden darf. Ist sie weg, such noch einmal.</string>
+    <string name="notice_allow_state">Wartet auf Erlaubnis</string>
+    <string name="notice_denied">USB-Zugriff verweigert</string>
+    <string name="notice_denied_text">Ohne Erlaubnis geht es mit dem Adapter nicht. Such noch einmal und erlaube den Zugriff.</string>
+    <string name="notice_denied_state">Erlaubnis verweigert</string>
+    <string name="notice_unsupported">Adapter passt nicht</string>
+    <string name="notice_unsupported_text">Ein Gerät mit der richtigen USB-Nummer ist angeschlossen, verhält sich aber nicht wie der unterstützte DAB-Adapter.</string>
+    <string name="notice_unsupported_state">Nicht unterstützt</string>
+    <string name="notice_starting">Adapter startet…</string>
+    <string name="notice_starting_text">Der Tuner fährt hoch.</string>
+    <string name="notice_starting_state">USB-Tuner startet</string>
+    <string name="notice_unplugged">Adapter getrennt</string>
+    <string name="notice_unplugged_text">Steck den Adapter wieder ein. Das Radio macht da weiter, wo es war.</string>
+    <string name="notice_no_web">Keine Webradios</string>
+    <string name="notice_no_web_text">Such nach Name, Land oder Genre oder öffne eine Playlist.</string>
+    <string name="notice_no_web_key">Webradio suchen</string>
+    <string name="notice_no_web_state">Online</string>
+    <string name="notice_web_card">Webradio</string>
+    <string name="notice_web_card_text">Über das Internet, ohne Adapter</string>
+    <string name="notice_antenna_card">Erst die Antenne</string>
+    <string name="notice_antenna_card_text">Am Fenster, nicht im Parkhaus</string>
+    <string name="notice_backup_card">Sicherung einspielen</string>
+    <string name="notice_backup_card_text">Sender und Favoriten aus einer Datei</string>
+    <string name="notice_playlist_card">Playlist öffnen</string>
+    <string name="notice_playlist_card_text">Aus einer Datei oder von einer Adresse</string>
+    <string name="notice_add_card">Von Hand eintragen</string>
+    <string name="notice_add_card_text">Name und Adresse</string>
+    <string name="notice_look_card">Beim Start suchen</string>
+    <string name="notice_look_card_on">An</string>
+    <string name="notice_look_card_off">Aus, nur für Webradio</string>
+</resources>

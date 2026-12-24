@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Radio screen -->
+    <string name="layout_title">Radioansicht</string>
+    <string name="layout_presets">Favoriten</string>
+    <string-array name="layout_shapes">
+        <item>4 unten</item>
+        <item>6 unten</item>
+        <item>8 unten</item>
+        <item>12 rechts</item>
+        <item>Keine Favoriten</item>
+    </string-array>
+    <string name="layout_pages">Seiten</string>
+    <string name="layout_fewer_pages">Weniger Seiten</string>
+    <string name="layout_more_pages">Mehr Seiten</string>
+    <plurals name="layout_hidden">
+        <item quantity="one">%1$d Favorit nur unter Sender</item>
+        <item quantity="other">%1$d Favoriten nur unter Sender</item>
+    </plurals>
+    <string name="layout_texts">Tasten und Text</string>
+    <string name="layout_step">Vor und zurück</string>
+    <string name="layout_step_presets">Favoriten</string>
+    <string name="layout_step_all">Alle Sender</string>
+    <string name="layout_clock">Uhr</string>
+    <string name="layout_details">Technische Details</string>
+    <string name="layout_details_note">Ensemble, Kanal und Frequenz</string>
+    <string name="layout_station_text">Text vom Sender</string>
+    <string name="layout_below">Unten</string>
+    <string name="layout_above">Oben</string>
+    <string name="layout_overlay">Über anderen Apps</string>
+    <string name="layout_overlay_note">Wenn Welle verdeckt ist</string>
+    <string name="layout_off">Aus</string>
+    <string name="layout_seconds">%1$d s</string>
+    <string name="layout_always">Immer</string>
+    <string name="layout_not_allowed">Welle darf nichts über anderen Apps zeigen, darum bleibt das aus.</string>
+    <string name="layout_cannot_allow">Auf diesem Gerät lässt sich das nicht erlauben, darum bleibt es aus.</string>
+    <string name="layout_edges">Rand des Bildschirms</string>
+    <string name="layout_notch">Notch frei lassen</string>
+    <string name="layout_no_status">Statusleiste ausblenden</string>
+    <string name="layout_full">Vollbild</string>
+    <string name="layout_full_note">Alle Leisten ausgeblendet</string>
+    <string name="layout_all_bars">Alle Leisten zeigen</string>
+
+    <!-- Sound -->
+    <string name="sound_title">Klang</string>
+    <string name="sound_welle">Welle</string>
+    <string name="sound_volume">Lautstärke</string>
+    <string name="sound_lower">Leiser</string>
+    <string name="sound_raise">Lauter</string>
+    <string name="sound_percent">%1$d %%</string>
+    <string name="sound_even">Gleichmäßig laut</string>
+    <string name="sound_even_note">Für alle Sender gleich</string>
+    <string name="sound_noise">Weniger Rauschen</string>
+    <string name="sound_noise_note">Dämpft es an leisen Stellen</string>
+    <string name="sound_others">Wenn eine andere App spricht</string>
+    <string name="sound_mute">Stumm</string>
+    <string name="sound_mute_note">Aus: Das Radio wird nur leiser</string>
+    <string name="sound_then">Lautstärke dann</string>
+    <string name="sound_then_note">Bei Ansagen vom Navi</string>
+    <string name="sound_traffic_and_back">Verkehr und Zurückspulen</string>
+    <string name="sound_traffic">Verkehrsmeldungen</string>
+    <string name="sound_traffic_note">Schaltet um und danach zurück</string>
+    <string name="sound_paused">Auch in der Pause</string>
+    <string name="sound_paused_note">Nie über die Musik anderer Apps</string>
+    <string name="sound_back">Zurück bis zu</string>
+    <string name="sound_back_note">Bleibt im Speicher</string>
+    <string name="sound_off">Aus</string>
+    <string name="sound_minutes">%1$d min</string>
+
+    <!-- About -->
+    <string name="about_title">Info</string>
+    <string name="about_app">Diese App</string>
+    <string name="about_version">Version</string>
+    <string name="about_adapter">USB-Adapter</string>
+    <string name="about_not_searched">Noch nicht gesucht</string>
+    <string name="about_none">Nicht gefunden</string>
+    <string name="about_asking">Wartet auf Erlaubnis</string>
+    <string name="about_denied">Erlaubnis verweigert</string>
+    <string name="about_unsupported">Nicht unterstützt</string>
+    <string name="about_starting">Startet…</string>
+    <string name="about_ready">Bereit</string>
+    <string name="about_lost">Getrennt</string>
+    <string name="about_search">Erneut suchen</string>
+    <string name="about_searching">Suche läuft…</string>
+    <string name="about_privacy">Datenschutz</string>
+    <string name="about_privacy_note">Was Welle sendet und an wen</string>
+    <string name="about_licences">Open-Source-Lizenzen</string>
+    <string name="about_purpose">DAB+ und Webradio fürs Auto</string>
+
+    <!-- Privacy -->
+    <string name="privacy_short">Kurz gesagt</string>
+    <string name="privacy_short_text">Welle ist ein Radio. Es gibt keine Konten, keine Werbung, keine Auswertung und kein Tracking, und seinem Entwickler sendet Welle nichts.</string>
+    <string name="privacy_device">Was auf dem Gerät bleibt</string>
+    <string name="privacy_device_text">Einstellungen, Senderlisten, Favoriten, Logos, gemerkte Titel und dein eigenes Bild liegen in der App. Deinstallierst du sie, sind sie weg. Eine Sicherung bleibt da, wo du sie gespeichert hast. Sichert Android dein Gerät, ist alles außer den Logos auch in dieser Sicherung. Andere Apps auf dem Gerät, zum Beispiel Launcher, können sehen, welcher Sender und welcher Titel läuft.</string>
+    <string name="privacy_web">Webradio</string>
+    <string name="privacy_web_text">Welle verbindet sich mit der Adresse des Senders, den du hörst. Dessen Server sieht deine IP-Adresse und den Namen „Welle/2.0“.</string>
+    <string name="privacy_search">Sendersuche</string>
+    <string name="privacy_search_text">Suchtext, Land und Genre gehen an den Suchdienst, der auf der Seite Webradio steht. Senderlogos kommen von den Adressen, die er nennt. Antwortet ein Server des Projekts Radio Browser nicht, fragt Welle einen anderen des Projekts.</string>
+    <string name="privacy_logos">Logos und DAB über das Internet</string>
+    <string name="privacy_logos_text">Zu jedem DAB-Sender schlägt Welle einen Namen unter radiodns.org nach. Macht der Sender mit, kommen sein Logo und seine Internetadresse von seinem Server. Kann dein Netz den Namen nicht nachschlagen, fragt Welle Quad9 oder Cloudflare.</string>
+    <string name="privacy_location">Standort</string>
+    <string name="privacy_location_text">Für das Design „Mit der Sonne“ und zum Abdunkeln liest Welle die Position, die das Gerät schon kennt. Gesendet wird sie nie. Ohne Erlaubnis schätzt Welle den Sonnenuntergang aus der Zeitzone.</string>
+    <string name="privacy_usb">USB</string>
+    <string name="privacy_usb_text">Welle spricht nur mit dem DAB-Adapter.</string>
+    <string name="privacy_faults">Meldungen für die Fehlersuche</string>
+    <string name="privacy_faults_text">Welle schreibt technische Meldungen ins Protokoll des Geräts. Hochgeladen wird nichts.</string>
+
+    <!-- Licences -->
+    <string name="licences_irt">DAB-Bibliothek des IRT</string>
+    <string name="licences_irt_text">Spricht mit dem USB-Tuner und dekodiert DAB+. Vom Institut für Rundfunktechnik.\nGNU LGPL 2.1 oder neuer</string>
+    <string name="licences_kotlin">Kotlin</string>
+    <string name="licences_kotlin_text">Die Sprache von Welle mit ihrer Standardbibliothek. Von JetBrains.\nApache License 2.0</string>
+    <string name="licences_fec">Reed-Solomon-Codec</string>
+    <string name="licences_fec_text">Behebt Empfangsfehler. Aus libfec von Phil Karn, KA9Q.\nGNU LGPL 2.1</string>
+    <string name="licences_barlow">Barlow</string>
+    <string name="licences_barlow_text">Die Schrift. Von The Barlow Project Authors.\nSIL Open Font License 1.1</string>
+    <string name="licences_conscrypt">Conscrypt</string>
+    <string name="licences_conscrypt_text">Sichere Verbindungen auf Android 4. Von Google.\nApache License 2.0</string>
+    <string name="licences_roots">Stammzertifikate</string>
+    <string name="licences_roots_text">Damit alte Geräte neuere Webserver prüfen können. Die Liste von Mozilla, wie in Eclipse Temurin 25.\nMozilla Public License 2.0</string>
+    <string name="licences_boringssl">BoringSSL</string>
+    <string name="licences_boringssl_text">Die Verschlüsselung in Conscrypt. Von Google, aus OpenSSL.\nLizenzen: OpenSSL, SSLeay, ISC und MIT</string>
+    <string name="licences_in_full">Lizenzen im Wortlaut</string>
+    <string name="licences_lgpl_note">Für die DAB-Bibliothek, Copyright © 2018 IRT GmbH, und den Reed-Solomon-Codec darin, Copyright © 2002–2004 Phil Karn, KA9Q. Die Bibliothek wurde für Welle geändert. Ihr Quellcode mit allen Änderungen gehört zum Quellcode von Welle.</string>
+    <string name="licences_ofl_note">Für die Schrift Barlow</string>
+    <string name="licences_apache_note">Für Conscrypt und Kotlin</string>
+    <string name="licences_mpl_note">Für die Stammzertifikate. Ihre Liste gehört zum Quellcode von Welle.</string>
+    <string name="licences_boringssl_note">Für die Verschlüsselung in Conscrypt</string>
+
+    <!-- Choosing a file -->
+    <string name="files_title">Datei wählen</string>
+    <string name="files_up">Ein Ordner höher</string>
+    <string name="files_card">Speicherkarte</string>
+    <string name="files_only">Nur %1$s</string>
+    <string name="files_wait">Einen Moment…</string>
+    <string name="files_empty">Hier gibt es nichts auszuwählen.</string>
+    <string name="files_no_storage">Welle findet auf diesem Gerät keine Ordner und keinen USB-Stick.</string>
+    <string name="files_lost">Dieser Ordner lässt sich nicht lesen</string>
+</resources>

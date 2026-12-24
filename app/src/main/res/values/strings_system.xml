@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Notification -->
+    <string name="system_channel">Radio controls</string>
+    <string name="system_previous">Previous</string>
+    <string name="system_next">Next</string>
+    <string name="system_play">Play</string>
+    <string name="system_pause">Pause</string>
+
+    <!-- What the radio is doing, for the notification, the lock screen and launchers -->
+    <string name="system_paused">Paused</string>
+    <string name="system_muted">Another app has the sound</string>
+    <string name="system_tuning">Tuning…</string>
+    <string name="system_no_signal">No signal</string>
+    <string name="system_going_online">No signal. Trying the internet…</string>
+    <string name="system_connecting">Connecting…</string>
+    <string name="system_buffering">Buffering… %1$d %%</string>
+    <string name="system_reconnecting">Reconnecting…</string>
+    <string name="system_no_answer">The stream does not answer</string>
+    <string name="system_unplayable">This device cannot play the sound</string>
+    <string name="system_data_used">Mobile data for this month is used up</string>
+    <string name="system_scanning">Looking for stations… %1$d %%</string>
+    <string name="system_no_stations">No stations yet</string>
+    <string name="system_no_adapter">No adapter found</string>
+    <string name="system_allow">Allow USB access</string>
+    <string name="system_denied">USB access denied</string>
+    <string name="system_unsupported">Adapter not supported</string>
+    <string name="system_starting">Starting adapter…</string>
+    <string name="system_unplugged">Adapter disconnected</string>
+
+    <!-- A message, also over other apps -->
+    <string name="system_limit">Your limit for mobile data this month is reached</string>
+
+    <!-- Traffic news, also over other apps -->
+    <string name="system_traffic">Traffic news</string>
+    <string name="system_traffic_from">From %1$s</string>
+    <string name="system_traffic_line">Traffic news from %1$s</string>
+    <string name="system_skip">Skip</string>
+
+    <!-- Buttons on the steering wheel -->
+    <string name="system_key_next">Next track</string>
+    <string name="system_key_previous">Previous track</string>
+    <string name="system_key_play_pause">Play / pause</string>
+    <string name="system_key_play">Play</string>
+    <string name="system_key_pause">Pause</string>
+    <string name="system_key_stop">Stop</string>
+    <string name="system_key_forward">Fast forward</string>
+    <string name="system_key_rewind">Rewind</string>
+    <string name="system_key_headset">Headset button</string>
+    <string name="system_key_volume_up">Volume up</string>
+    <string name="system_key_volume_down">Volume down</string>
+    <string name="system_key_mute">Mute</string>
+    <string name="system_key_call">Answer call</string>
+    <string name="system_key_hang_up">End call</string>
+    <string name="system_key_voice">Voice control</string>
+    <string name="system_key_menu">Menu</string>
+    <string name="system_key_search">Search</string>
+    <string name="system_key_channel_up">Channel up</string>
+    <string name="system_key_channel_down">Channel down</string>
+    <string name="system_key_other">Button %1$d</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stations_presets">Favoriten</string>
+    <string name="stations_presets_note">In deiner Reihenfolge</string>
+    <string name="stations_all">Alle Sender</string>
+    <string name="stations_all_note">Von A bis Z</string>
+    <string name="stations_dab">DAB+</string>
+    <string name="stations_dab_note">Über die Antenne</string>
+    <string name="stations_web_note">Über das Internet</string>
+    <string name="stations_songs">Titel</string>
+    <string name="stations_songs_note">Von dir gemerkt</string>
+
+    <string name="stations_search">Sender suchen</string>
+    <string name="stations_clear">Suche leeren</string>
+    <string name="stations_scan">Suchlauf</string>
+    <string name="stations_find_web">Webradio suchen</string>
+    <string name="stations_star_hint">Ein Tipp auf den Stern speichert. Halte einen Sender, um den Platz zu wählen.</string>
+    <string name="stations_save_star">%1$s speichern</string>
+    <string name="stations_missing">Zuletzt nicht gefunden</string>
+
+    <string name="stations_none_match">Kein Sender passt. Leere die Suche oder starte einen Suchlauf.</string>
+    <string name="stations_none">Noch keine Sender. Starte einen Suchlauf oder such Webradio.</string>
+    <string name="stations_none_dab">Noch keine DAB+-Sender. Ein Suchlauf findet, was hier zu empfangen ist.</string>
+    <string name="stations_none_web">Noch kein Webradio. Such nach Name, Land oder Genre.</string>
+    <string name="stations_none_preset">Noch keine Favoriten. Tippe bei einem Sender auf den Stern.</string>
+
+    <string name="stations_empty">Frei</string>
+    <string name="stations_order_hint">Zieh einen Sender an seinen neuen Platz. Oder tippe erst auf ihn, dann auf den Platz.</string>
+    <string name="stations_remove">%1$s entfernen</string>
+    <string name="stations_save_to">Wähle einen Platz für %1$s</string>
+    <string name="stations_move">%1$s liegt auf Platz %2$d. Zum Verschieben tippe auf einen anderen.</string>
+
+    <string name="stations_songs_hint">Tippe beim Radio auf „Merken“, und der Titel steht hier.</string>
+    <string name="stations_no_songs">Noch keine Titel.</string>
+    <string name="stations_save_list">Liste speichern</string>
+    <string name="stations_saved">In Dokumente gespeichert</string>
+    <string name="stations_today">Heute, %1$s</string>
+    <string name="stations_yesterday">Gestern, %1$s</string>
+    <string name="stations_day">d. MMMM</string>
+    <string name="stations_day_year">d. MMMM yyyy</string>
+</resources>

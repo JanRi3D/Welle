@@ -1,0 +1,47 @@
+{
+  "name": "Classic Dials",
+  "day": "Ivory",
+  "night": "Walnut",
+  "sets": [
+    {
+      "name": "Walnut",
+      "sky": "#2A2019",
+      "ground": "#1D1510",
+      "text": "#F6ECD6",
+      "muted": "#C2B08F",
+      "button": "#382E26",
+      "edge": "#4A3A2B",
+      "main": "#F2542D"
+    },
+    {
+      "name": "Racing green",
+      "sky": "#1B3728",
+      "ground": "#12281D",
+      "text": "#F6ECD6",
+      "muted": "#B9BFA6",
+      "button": "#2A4434",
+      "edge": "#2C4A39",
+      "main": "#F2542D"
+    },
+    {
+      "name": "Navy",
+      "sky": "#1F2F47",
+      "ground": "#152235",
+      "text": "#F6ECD6",
+      "muted": "#B0B9C6",
+      "button": "#2E3C51",
+      "edge": "#33455F",
+      "main": "#F2542D"
+    },
+    {
+      "name": "Ivory",
+      "sky": "#EADFC9",
+      "ground": "#D9CCB4",
+      "text": "#1E140B",
+      "muted": "#4F3F2A",
+      "button": "#DCD1BC",
+      "edge": "#93815F",
+      "main": "#B3200C"
+    }
+  ]
+}

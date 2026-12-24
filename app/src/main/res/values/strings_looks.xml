@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Picture -->
+    <string name="picture_title">Picture</string>
+    <string name="picture_slideshow">Slideshow</string>
+    <string name="picture_station">Pictures from the station</string>
+    <string name="picture_station_note">Off: always the logo</string>
+    <string name="picture_see_through">See-through</string>
+    <string name="picture_off">Off</string>
+    <string name="picture_percent">%1$d %%</string>
+    <string name="picture_dim">Dimmer after sunset</string>
+    <string name="picture_brightness">Brightness then</string>
+    <string name="picture_behind">Behind the picture</string>
+    <string name="picture_behind_note">Seen when a station sends no picture, or when the slideshow is see-through.</string>
+    <!-- In the order of the enum Backdrop. -->
+    <string-array name="picture_backdrops">
+        <item>None</item>
+        <item>Bars</item>
+        <item>Circle</item>
+        <item>Rainbow</item>
+        <item>Equaliser</item>
+        <item>Waves</item>
+        <item>Retro</item>
+        <item>Your picture</item>
+    </string-array>
+    <string name="picture_moment">One moment…</string>
+    <string name="picture_no_picture">Welle cannot open this as a picture.</string>
+
+    <!-- Look -->
+    <string name="look_title">Look</string>
+    <string name="look_time">Time of day</string>
+    <!-- In the order of the enum Daytime. -->
+    <string-array name="look_times">
+        <item>With the sun</item>
+        <item>Like the device</item>
+        <item>Night</item>
+        <item>Dawn</item>
+        <item>Day</item>
+        <item>Dusk</item>
+    </string-array>
+    <string name="look_sun">“With the sun” changes at sunrise and sunset. It uses the last known position, or the time zone.</string>
+    <string name="look_main">Main button and dial</string>
+    <!-- In the order of the enum Accent. -->
+    <string-array name="look_accents">
+        <item>Amber</item>
+        <item>Mint</item>
+        <item>Sky blue</item>
+    </string-array>
+    <string name="look_own_main">%1$s has its own colours for them.</string>
+    <string name="look_theme">Change the whole theme</string>
+    <string name="look_theme_note">Open one from a file</string>
+
+    <!-- Themes -->
+    <string name="themes_title">Themes</string>
+    <string name="themes_open">Open a theme file</string>
+    <string name="themes_tap">Tap one to use it</string>
+    <string name="themes_built_in">Built in, cannot be removed</string>
+    <string name="themes_from_file">From a file</string>
+    <string name="themes_horizon">Horizon has its own colours for dawn, day, dusk and night.</string>
+    <string name="themes_by_day">By day</string>
+    <string name="themes_at_night">At night</string>
+    <string name="themes_see">See it on the radio</string>
+    <string name="themes_save">Save as a file</string>
+    <string name="themes_save_note">To change its colours or pass it on</string>
+    <string name="themes_saved">Saved in Download as %1$s</string>
+    <string name="themes_remove">Remove this theme</string>
+    <string name="themes_about">A theme is a small text file with a name and its colours. To make your own, save one, change it in any text editor and open it here.</string>
+    <string name="themes_way_back">The settings always keep these colours, so you can always find your way back.</string>
+    <string name="themes_no_theme">This file is no theme for Welle.</string>
+    <string name="themes_use">Use the theme “%1$s”?</string>
+    <string name="themes_checked">Checked: its text is easy to read. Welle takes the colours, and every button stays where it is.</string>
+    <string name="themes_choice">It has these colours. You choose one for the day and one for the night:</string>
+    <string name="themes_no_choice">It has these colours, for the day and for the night:</string>
+    <string name="themes_use_key">Use this theme</string>
+    <string name="themes_not_now">Not now</string>
+    <string name="themes_hard_to_read">This theme would be hard to read</string>
+    <string name="themes_hard_to_read_text">Its text is too close in colour to the background. Welle keeps the theme you have.</string>
+    <string name="themes_another">Choose another file</string>
+    <string name="themes_remove_title">Remove the theme “%1$s”?</string>
+    <string name="themes_remove_text">You can open its file again later, if you still have it.</string>
+    <string name="themes_keep">Keep it</string>
+</resources>

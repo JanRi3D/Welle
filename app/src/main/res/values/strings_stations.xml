@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The groups, and the small line under each -->
+    <string name="stations_presets">My presets</string>
+    <string name="stations_presets_note">In your order</string>
+    <string name="stations_all">All stations</string>
+    <string name="stations_all_note">From A to Z</string>
+    <string name="stations_dab">DAB+</string>
+    <string name="stations_dab_note">Over the antenna</string>
+    <string name="stations_web_note">Over the internet</string>
+    <string name="stations_songs">Songs</string>
+    <string name="stations_songs_note">That you kept</string>
+
+    <string name="stations_search">Search stations</string>
+    <string name="stations_clear">Clear the search</string>
+    <string name="stations_scan">Scan</string>
+    <string name="stations_find_web">Find web radio</string>
+    <string name="stations_star_hint">Tap a star to save a station. Hold a station to choose its place.</string>
+    <string name="stations_save_star">Save %1$s as a preset</string>
+    <!-- Under a preset that the last scan did not find -->
+    <string name="stations_missing">Not in the last scan</string>
+
+    <!-- What stands in an empty list -->
+    <string name="stations_none_match">No station matches. Clear the search or scan again.</string>
+    <string name="stations_none">No stations yet. Run a scan, or find web radio.</string>
+    <string name="stations_none_dab">No DAB+ stations yet. Run a scan to find what can be received here.</string>
+    <string name="stations_none_web">No web radio yet. Find some by name, country or genre.</string>
+    <string name="stations_none_preset">No presets yet. Tap the star of a station to save it here.</string>
+
+    <!-- The presets -->
+    <string name="stations_empty">Empty</string>
+    <string name="stations_order_hint">Drag a station to its new place. Or tap it, then tap the place.</string>
+    <string name="stations_remove">Remove %1$s</string>
+    <string name="stations_save_to">Save %1$s to a preset</string>
+    <string name="stations_move">%1$s is preset %2$d. Tap another place to move it.</string>
+
+    <!-- The kept songs -->
+    <string name="stations_songs_hint">Tap “Keep song” on the radio screen and it is noted here.</string>
+    <string name="stations_no_songs">No songs yet.</string>
+    <string name="stations_save_list">Save the list</string>
+    <string name="stations_saved">Saved to Documents</string>
+    <!-- When a song was kept. The last two are date patterns: 12 December, 12 December 2026 -->
+    <string name="stations_today">Today, %1$s</string>
+    <string name="stations_yesterday">Yesterday, %1$s</string>
+    <string name="stations_day">d MMMM</string>
+    <string name="stations_day_year">d MMMM yyyy</string>
+</resources>
