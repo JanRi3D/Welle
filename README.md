@@ -1,6 +1,6 @@
 # Welle
 
-[Releases](https://github.com/JanRi3D/Welle/releases) · [Version 1](https://github.com/JanRi3D/Welle/tree/v1)
+**[Download v2.0.0 APK](https://github.com/JanRi3D/Welle/releases/download/v2.0.0/welle-2.0.0-release.apk)** · [Releases](https://github.com/JanRi3D/Welle/releases) · [Version 1](https://github.com/JanRi3D/Welle/tree/v1)
 
 <p align="center">
   <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="160" alt="Welle logo">
@@ -11,10 +11,6 @@ Plug in a USB adapter to listen over the antenna, or use web radio without one.
 Control it with the touchscreen, a rotary knob or supported steering wheel buttons.
 
 There are no accounts, no advertising and no tracking. Menus are in English and German.
-
-> [!NOTE]
-> This is version 2, a complete rewrite. It has no release yet, so [build it yourself](#building)
-> to try it. The latest download is [Welle 1.2.0](https://github.com/JanRi3D/Welle/releases/tag/v1.2.0).
 
 [Screenshots](#screenshots) · [How to use](#how-to-use) · [Settings](#settings) · [Known issues](#known-issues) · [Building](#building)
 
